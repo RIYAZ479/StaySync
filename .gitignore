@@ -1,0 +1,29 @@
+﻿# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+build/
+coverage/
+
+# IDE
+.idea/
+.vscode/
+
+# Android
+staysync-mobile/android/local.properties
+staysync-mobile/android/.gradle/
+staysync-mobile/android/app/build/
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
